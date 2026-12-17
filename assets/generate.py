@@ -537,7 +537,7 @@ sidecard("side-gym.svg", 2, "GymApp",
 sidecard("side-planner.svg", 3, "Planlama Ajanı",
          ["Autonomous task-planning agent that breaks goals into", "actionable plans, powered by Llama-3.3-70B on Groq."],
          ["Python", "Groq", "Llama 3.3", "LLM Agent"], "COMPLETED", AMBER)
-sidecard("side-tarsau.svg", 4, "tarsau",
-         ["Command-line archiving tool written in C — packs and", "unpacks text files into a single .sau archive format."],
-         ["C", "Makefile", "CLI", "Linux"], "COMPLETED", VIOLET)
+sidecard("side-metro.svg", 4, "Gebze–Darıca Metro GIS",
+         ["Before the M1 metro opens: walking time to a station for every", "building, bus–metro links, feeder proposals and a live WebGIS."],
+         ["PostGIS", "pgRouting", "QGIS", "Python", "Leaflet"], "COMPLETED", VIOLET)
 footer()

@@ -36,7 +36,7 @@
 <a href="https://github.com/MaviMakumba/AfetBilgilendirmeSistemi"><img src="./assets/side-afet.svg" width="49%" alt="Afet Bilgilendirme Sistemi" /></a>
 <a href="https://github.com/MaviMakumba/GymApp"><img src="./assets/side-gym.svg" width="49%" alt="GymApp" /></a>
 <a href="https://github.com/MaviMakumba/planlama-ajani"><img src="./assets/side-planner.svg" width="49%" alt="Planlama Ajanı" /></a>
-<a href="https://github.com/MaviMakumba/tarsau"><img src="./assets/side-tarsau.svg" width="49%" alt="tarsau" /></a>
+<a href="https://github.com/MaviMakumba/gebze-darica-metro-cbs"><img src="./assets/side-metro.svg" width="49%" alt="Gebze–Darıca Metro GIS — station walk times for every building, bus–metro links and a live WebGIS" /></a>
 
 <br/><br/>
 
