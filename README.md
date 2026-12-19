@@ -27,7 +27,7 @@
 </a>
 
 <img src="./assets/card-acikgida.svg" width="49%" alt="Açık Gıda — TÜBİTAK 2209-B, explainable AI health scoring for packaged foods (in development)" />
-<a href="https://github.com/MaviMakumba/BSM461_Proje_1A_B231210065"><img src="./assets/card-iot.svg" width="49%" alt="Real-Time IoT Anomaly Pipeline — Kafka, Spark Structured Streaming, Delta Lake (in development)" /></a>
+<a href="https://github.com/MaviMakumba/gebze-darica-metro-cbs"><img src="./assets/card-metro.svg" width="49%" alt="Gebze–Darıca Metro GIS — walking access to the M1 metro for every building, bus–metro links and a live WebGIS (completed)" /></a>
 
 <br/><br/>
 
@@ -36,7 +36,7 @@
 <a href="https://github.com/MaviMakumba/AfetBilgilendirmeSistemi"><img src="./assets/side-afet.svg" width="49%" alt="Afet Bilgilendirme Sistemi" /></a>
 <a href="https://github.com/MaviMakumba/GymApp"><img src="./assets/side-gym.svg" width="49%" alt="GymApp" /></a>
 <a href="https://github.com/MaviMakumba/planlama-ajani"><img src="./assets/side-planner.svg" width="49%" alt="Planlama Ajanı" /></a>
-<a href="https://github.com/MaviMakumba/gebze-darica-metro-cbs"><img src="./assets/side-metro.svg" width="49%" alt="Gebze–Darıca Metro GIS — station walk times for every building, bus–metro links and a live WebGIS" /></a>
+<a href="https://github.com/MaviMakumba/BSM461_Proje_1A_B231210065"><img src="./assets/side-iot.svg" width="49%" alt="Real-Time IoT Anomaly Pipeline — Kafka, Spark Structured Streaming, Delta Lake (completed)" /></a>
 
 <br/><br/>
 

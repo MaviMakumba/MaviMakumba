@@ -424,11 +424,12 @@ def nexstream():
 
 
 # ------------------------------------------------------------------ IN-DEV CARDS
-def devcard(fname, mission, title, subtitle, lines, phases, active, stack, accent, note):
+def devcard(fname, mission, title, subtitle, lines, phases, active, stack, accent, note,
+            status="IN DEVELOPMENT", status_color=GOLD):
     W, H = 590, 420
     p = [frame(W, H, accent, AMBER, cut=18, speed=9)]
     p.append(f'<text x="28" y="40" class="mono" font-size="11.5" letter-spacing="2" fill="{AMBER}">{esc(mission)}</text>')
-    p.append(pill(W - 24, 22, "IN DEVELOPMENT", GOLD))
+    p.append(pill(W - 24, 22, status, status_color))
     p.append(f'<text x="26" y="88" class="sans" font-size="31" font-weight="800" fill="{TEXT}" filter="url(#g)">{esc(title)}</text>')
     p.append(f'<text x="28" y="114" class="sans" font-size="15" fill="{accent}">{esc(subtitle)}</text>')
     for i, ln in enumerate(lines):
@@ -441,10 +442,11 @@ def devcard(fname, mission, title, subtitle, lines, phases, active, stack, accen
     n = len(phases)
     xs = [x0 + (x1 - x0) * i / (n - 1) for i in range(n)]
     ly = ry + 24
+    end = xs[min(active, n - 1)]
     p.append(f'<line x1="{x0}" y1="{ly}" x2="{x1}" y2="{ly}" stroke="#4a3a62" stroke-width="2"/>')
-    p.append(f'<line x1="{x0}" y1="{ly}" x2="{xs[active]:.0f}" y2="{ly}" stroke="{accent}" stroke-width="3" filter="url(#g)" '
-             f'stroke-dasharray="{xs[active]-x0:.0f}" stroke-dashoffset="{xs[active]-x0:.0f}">'
-             f'<animate attributeName="stroke-dashoffset" from="{xs[active]-x0:.0f}" to="0" dur="1.6s" begin=".3s" fill="freeze"/></line>')
+    p.append(f'<line x1="{x0}" y1="{ly}" x2="{end:.0f}" y2="{ly}" stroke="{accent}" stroke-width="3" filter="url(#g)" '
+             f'stroke-dasharray="{end-x0:.0f}" stroke-dashoffset="{end-x0:.0f}">'
+             f'<animate attributeName="stroke-dashoffset" from="{end-x0:.0f}" to="0" dur="1.6s" begin=".3s" fill="freeze"/></line>')
     for i, (xx, ph) in enumerate(zip(xs, phases)):
         if i < active:
             p.append(f'<circle cx="{xx:.0f}" cy="{ly}" r="8" fill="{accent}" filter="url(#g)"/>'
@@ -520,14 +522,15 @@ devcard("card-acikgida.svg", "MISSION 02 // TÜBİTAK 2209-B RESEARCH", "Açık 
          "My role: backend — PostgreSQL data model, import pipeline, REST API."],
         ["DATA", "BACKEND API", "AI MODELS", "MOBILE APP"], 2,
         ["FastAPI", "PostgreSQL", "LightGBM", "SHAP", "Expo"], CYAN, "private repo")
-devcard("card-iot.svg", "MISSION 03 // BIG DATA · BSM 461", "Real-Time IoT Anomaly Pipeline",
-        "Streaming analytics for a 200-sensor network",
-        ["Designed for 2,000 events/s sustained and 2× peak load.",
-         "Goal: flag anomalous sensors within 5 seconds of the event.",
-         "Resilient to 15% late data, duplicates and dirty records.",
-         "Kafka → Spark Structured Streaming → Delta Lake on S3."],
-        ["TOPIC DESIGN", "ANOMALY STREAM", "DELTA SINK", "CHAOS TESTS"], 1,
-        ["Kafka 4", "Spark 3.5", "Delta Lake", "DuckDB", "Docker"], PINK, "group project")
+devcard("card-metro.svg", "MISSION 03 // GIS · TERM PROJECT", "Gebze–Darıca Metro GIS",
+        "Who can walk to the new M1 metro, building by building",
+        ["Population spread to ~72,700 homes with a dasymetric method.",
+         "Walk times on the real street network, not 800 m circles.",
+         "15-min walk to rail: 86k people today → 356k with the M1.",
+         "67 bus lines parsed; 22 feeder proposals for weak links."],
+        ["DATA", "WALK ACCESS", "BUS LINKS", "WEBGIS"], 4,
+        ["PostGIS", "pgRouting", "QGIS", "Python", "Leaflet"], PINK, "live WebGIS on GitHub Pages",
+        status="COMPLETED", status_color=GREEN)
 sidecard("side-afet.svg", 1, "Afet Bilgilendirme Sistemi",
          ["IoT smart-building safety: NFC access control that autonomously", "unlocks exits on earthquake/fire, with live web + mobile dashboards."],
          ["C++", "NodeMCU", "MQTT", "Firebase", ".NET MVC"], "COMPLETED", CYAN)
@@ -537,7 +540,7 @@ sidecard("side-gym.svg", 2, "GymApp",
 sidecard("side-planner.svg", 3, "Planlama Ajanı",
          ["Autonomous task-planning agent that breaks goals into", "actionable plans, powered by Llama-3.3-70B on Groq."],
          ["Python", "Groq", "Llama 3.3", "LLM Agent"], "COMPLETED", AMBER)
-sidecard("side-metro.svg", 4, "Gebze–Darıca Metro GIS",
-         ["Before the M1 metro opens: walking time to a station for every", "building, bus–metro links, feeder proposals and a live WebGIS."],
-         ["PostGIS", "pgRouting", "QGIS", "Python", "Leaflet"], "COMPLETED", VIOLET)
+sidecard("side-iot.svg", 4, "Real-Time IoT Anomaly Pipeline",
+         ["Group project: streaming anomaly detection for a 200-sensor", "network, Kafka → Spark Structured Streaming → Delta Lake."],
+         ["Kafka", "Spark", "Delta Lake", "DuckDB", "Docker"], "COMPLETED", VIOLET)
 footer()
