@@ -26,7 +26,7 @@
   <img src="./assets/card-nexstream.svg" width="100%" alt="NexStream News Engine — 16-service, AI-powered news platform live at nexstreamnews.com" />
 </a>
 
-<img src="./assets/card-acikgida.svg" width="49%" alt="Açık Gıda — TÜBİTAK 2209-B, explainable AI health scoring for packaged foods (in development)" />
+<img src="./assets/card-acikgida.svg" width="49%" alt="Açık Gıda — TÜBİTAK 2209-B, explainable AI health scoring for packaged foods (completed)" />
 <a href="https://github.com/MaviMakumba/gebze-darica-metro-cbs"><img src="./assets/card-metro.svg" width="49%" alt="Gebze–Darıca Metro GIS — walking access to the M1 metro for every building, bus–metro links and a live WebGIS (completed)" /></a>
 
 <br/><br/>

@@ -520,8 +520,9 @@ devcard("card-acikgida.svg", "MISSION 02 // TÜBİTAK 2209-B RESEARCH", "Açık 
          "Built on Türkiye's official 2026 nutrition score + Open Food Facts.",
          "Explainable by design: every point traced to sugar, salt, fat, fiber…",
          "My role: backend — PostgreSQL data model, import pipeline, REST API."],
-        ["DATA", "BACKEND API", "AI MODELS", "MOBILE APP"], 2,
-        ["FastAPI", "PostgreSQL", "LightGBM", "SHAP", "Expo"], CYAN, "private repo")
+        ["DATA", "BACKEND API", "AI MODELS", "MOBILE APP"], 4,
+        ["FastAPI", "PostgreSQL", "LightGBM", "SHAP", "Expo"], CYAN, "private repo",
+        status="COMPLETED", status_color=GREEN)
 devcard("card-metro.svg", "MISSION 03 // GIS · TERM PROJECT", "Gebze–Darıca Metro GIS",
         "Who can walk to the new M1 metro, building by building",
         ["Population spread to ~72,700 homes with a dasymetric method.",
